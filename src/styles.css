@@ -1,1 +1,59 @@
 /* You can add global styles to this file, and also import other style files */
+
+:root {
+  --bg: #0b0f2a;
+  --surface: #11172f;
+  --surface2: #1a1f3a;
+  --border: rgba(95, 109, 177, 0.35);
+  --accent: #76b7ff;
+  --accent2: #a073ff;
+  --text: #ecf1ff;
+  --muted: #919ab6;
+  --danger: #ff6b82;
+  --success: #39ffaa;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  background: radial-gradient(circle at 10% 0%, #101635 0%, #070e24 45%, #030610 100%);
+  color: var(--text);
+  font-family: 'DM Mono', monospace;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 24px 12px 48px;
+  overflow-x: hidden;
+}
+
+header {
+  width: calc(100vw - 24px);
+  max-width: 1200px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0 auto 20px;
+  padding: 0 12px;
+}
+
+.logo {
+  font-family: 'Syne', sans-serif;
+  font-weight: 800;
+  font-size: 24px;
+  color: #e5ebff;
+  text-shadow: 0 0 12px rgba(140, 105, 255, 0.45);
+}
+
+.logo span { color: var(--accent); }
+
+.day-badge {
+  font-size: 10px;
+  color: #a7b1ce;
+  border: 1px solid var(--border);
+  padding: 4px 12px;
+  border-radius: 999px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
