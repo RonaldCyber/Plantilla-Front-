@@ -32,9 +32,10 @@
     </div>
 
     <div class="controls">
-      <button class="btn btn-start" id="startBtn" [disabled]="!activeTask" (click)="startTask(activeTask!)">
-        ▶ Empezar
-      </button>
+      <button class="btn btn-start" [disabled]="!activeTask || isRunning" (click)="startTask()">
+          ▶ Empezar
+        </button>
+
       <button class="btn btn-stop" id="stopBtn" [disabled]="!activeTask" (click)="finalizar()">
         ■ Finalizar
       </button>
